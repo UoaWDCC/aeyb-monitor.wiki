@@ -1,0 +1,2 @@
+## Branch names
+Branch names should be in lowercase and follow the format AEYB/#[ticket no.]-[ticket title]. For example, `AEYB/#15-authentication-endpoint`. Ticket numbers, are the issue numbers which can be seen on the project board.
