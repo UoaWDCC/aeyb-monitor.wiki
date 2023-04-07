@@ -1,5 +1,5 @@
-### Setup
+## Setup
 Read the `README` in order to set up the project.
 
-### Conventions
+## Conventions
 Read the conventions page.
