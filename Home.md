@@ -6,3 +6,6 @@ Welcome to aeyb-monitor, this is a page which will explain conventions that will
 
 ## Goals for aeyb-monitor
 TBC
+
+## How to create a branch for you ticket
+TBC
