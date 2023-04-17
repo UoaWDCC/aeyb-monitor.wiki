@@ -1,0 +1,3 @@
+- [Getting Started](https://github.com/UoaWDCC/aeyb-monitor/wiki/Getting-Started)
+- [Conventions](https://github.com/UoaWDCC/aeyb-monitor/wiki/Conventions)
+- [System Architecture](https://github.com/UoaWDCC/aeyb-monitor/wiki/System-Architecture)
